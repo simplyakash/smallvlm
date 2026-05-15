@@ -1,4 +1,5 @@
 import torch
+from torch.utils.data import DataLoader
 from torchvision import transforms
 from transformers import DistilBertTokenizer
 from tqdm import tqdm
